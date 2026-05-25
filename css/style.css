@@ -1,0 +1,174 @@
+/*  start global style  */
+
+:root {
+    --dark_color: #19283F;
+    --green_color: #0EC9C2;
+    --red_color: #FF3150;
+    --yellow_color: #FFD134;
+    --light_color: #EFF7FA;
+    --bs-dark: #212529;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+
+/*  end global style  */
+
+
+/* start nav style */
+
+.navbar {
+    background-color: var(--dark_color) !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--green_color) !important;
+}
+
+.search {
+    border-left: 2px solid var(--green_color);
+    color: var(--green_color);
+}
+
+.main_button,
+.main_button.active,
+.main_button:hover {
+    color: var(--yellow_color) !important;
+    background-color: var(--red_color) !important;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+
+/* end nav style */
+
+
+/* start landing */
+
+.landing_section {
+    background-color: var(--dark_color);
+    min-height: 100vh;
+}
+
+
+/* end landing */
+
+
+/* start skills */
+
+.main_sec::after {
+    content: "";
+    width: 150px;
+    height: 3px;
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--green_color);
+}
+
+.h3_skills,
+.h2_team {
+    color: var(--yellow_color);
+}
+
+.skills_icon_number {
+    height: 200px;
+}
+
+.h4_skill,
+.icon_skills {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.h4_skill {
+    font-size: 11rem;
+    color: var(--light_color);
+}
+
+.icon_skills {
+    color: var(--green_color);
+    font-size: 60px;
+}
+
+
+/* end skills */
+
+
+/* start application */
+
+.application_section {
+    background-color: var(--light_color);
+}
+
+
+/* end application */
+
+
+/* start stuff */
+
+.stuff_section .p_stuff {
+    max-width: 500px;
+    font-weight: 500;
+}
+
+.stuff_section .left_side p,
+.team_section .team_head {
+    font-weight: 500;
+}
+
+
+/* start team */
+
+.team_section {
+    background-color: var(--light_color);
+}
+
+.team_section .team_body_items .team_head {
+    background-color: var(--green_color);
+    width: 100%;
+}
+
+.team_section .team_body_items .team_item .desc {
+    background-color: #fff;
+    margin-top: -10px;
+}
+
+
+/* start project */
+
+.startproject {
+    background-color: var(--dark_color);
+}
+
+.startproject p {
+    color: rgba(255, 255, 255, .5)!important;
+}
+
+
+/* blog start */
+
+.blogs_section .blog_body_items .card {
+    width: 400px;
+}
+
+
+/* start subscribe */
+
+.subscribe {
+    background-color: var(--yellow_color);
+}
+
+.subscribe .btn-dark {
+    color: var(--yellow_color);
+}
+
+footer {
+    background-color: var(--dark_color);
+}
